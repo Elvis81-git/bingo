@@ -1,0 +1,5 @@
+{
+  "name": "6x6 Bingo Challenge",
+  "description": "一個 6x6 的 Bingo 遊戲，點擊格子進行標記，集滿 5 條線即可獲勝。",
+  "requestFramePermissions": []
+}
